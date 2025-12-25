@@ -1,0 +1,5 @@
+image:
+  repository: "advertize"
+  tag: "latest"
+
+replicaCount: 1

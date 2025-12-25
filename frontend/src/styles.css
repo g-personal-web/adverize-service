@@ -1,0 +1,13 @@
+:root{--container-width:960px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;display:flex;justify-content:center;padding:24px}
+.container{width:var(--container-width)}
+header{display:flex;justify-content:space-between;align-items:center}
+nav button{margin-left:8px}
+.searchBar{display:flex;gap:8px;margin:12px 0}
+.results{list-style:none;padding:0}
+.result{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #eee}
+.result img{width:80px;height:80px;object-fit:cover}
+.product img{max-width:300px}
+.error{color:#b00020}
+.raw{background:#f6f6f6;padding:8px;border-radius:4px;white-space:pre-wrap}
+footer{margin-top:24px;color:#666}

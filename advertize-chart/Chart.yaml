@@ -1,0 +1,6 @@
+apiVersion: v2
+name: advertize
+description: A simple Helm chart for the advertize Spring Boot app
+type: application
+version: 0.1.0
+appVersion: "0.0.1"
